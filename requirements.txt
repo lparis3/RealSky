@@ -1,11 +1,12 @@
+lenstronomy==1.13.6
+pyHalo==1.4.5
+mcfit
 numpy
 scipy
 matplotlib
 tqdm
 torch
 nflows
-lenstronomy
-pyHalo
 colossus
 h5py
 pandas
